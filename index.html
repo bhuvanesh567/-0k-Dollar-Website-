@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>iPhone 17 Pro Max — Beyond Gravity. — Apple</title>
+  <meta name="description" content="Experience the iPhone 17 Pro Max in an anti-gravity zero-G space. Explore titanium design, exploded engineering, Apple Intelligence, and spatial 3D visuals.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/src/style.css">
+</head>
+<body>
+
+  <!-- Premium Preloader Overlay -->
+  <div id="loading-overlay">
+    <div class="loader-content">
+      <div class="loader-logo">Apple</div>
+      <div class="loader-product">iPhone 17 Pro Max</div>
+      <div class="loader-bar-container">
+        <div class="loader-bar"></div>
+      </div>
+      <div class="loader-status">
+        <span class="status-text">Warping Gravity</span>
+        <span class="status-percent">0%</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Apple-Style Translucent Top Navbar -->
+  <nav id="main-nav" class="nav-transparent">
+    <div class="nav-container">
+      <div class="nav-left">
+        <a href="#" class="nav-logo">Apple</a>
+        <span class="nav-product-name">iPhone 17 Pro Max</span>
+      </div>
+      <div class="nav-center">
+        <a href="#overview" class="nav-link active">Overview</a>
+        <a href="#design" class="nav-link">Design</a>
+        <a href="#engineering" class="nav-link">Engineering</a>
+        <a href="#buy" class="nav-link">Buy Now</a>
+      </div>
+      <div class="nav-right">
+        <a href="#buy" class="nav-cta">Experience iPhone 17 Pro Max</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Left Floating HUD: Gravity & Orbital Info -->
+  <div id="hud-container">
+    <div class="hud-item" id="hud-gravity">
+      <span class="hud-label">G-FORCE FIELD</span>
+      <span class="hud-val">1.00 G</span>
+      <div class="hud-bar-container"><div class="hud-bar" style="width: 100%"></div></div>
+    </div>
+    <div class="hud-item" id="hud-magnetic">
+      <span class="hud-label">MAGNETIC ALIGNMENT</span>
+      <span class="hud-val">STABLE (100%)</span>
+    </div>
+    <div class="hud-item" id="hud-orbit">
+      <span class="hud-label">ORBITAL DRIFT</span>
+      <span class="hud-val">0.05 m/s</span>
+    </div>
+  </div>
+
+  <!-- Main Scroll Container containing 18 sections -->
+  <div id="scrolly-track">
+    <!-- Pinned Sticky Container -->
+    <div class="sticky-container">
+      <div class="ambient-glow"></div>
+      
+      <!-- Primary Canvas Renderer -->
+      <canvas id="product-canvas"></canvas>
+
+      <!-- Overlay of Narrative Content (18 Sequential Sections) -->
+      <div class="narrative-overlay">
+        
+        <!-- SECTION 1: HERO EXPERIENCE -->
+        <section class="story-beat section-hero active" id="sec-1">
+          <span class="category-tag">Future Materialized</span>
+          <h1 class="glow-text">iPhone 17 Pro Max</h1>
+          <p class="subtitle">Beyond Gravity.</p>
+          <p class="description">The most advanced iPhone ever created. Suspended in zero gravity, engineered with aerospace titanium.</p>
+          <div class="cta-row">
+            <a href="#buy" class="btn-primary">Experience Now</a>
+            <a href="#specs" class="btn-secondary">View Specifications</a>
+          </div>
+          <div class="scroll-indicator">
+            <div class="mouse"><div class="wheel"></div></div>
+            <span>Scroll to float</span>
+          </div>
+        </section>
+
+        <!-- SECTION 2: DESIGN STORY (Titanium Close-up) -->
+        <section class="story-beat beat-left" id="sec-2">
+          <span class="category-tag">Aerospace Grade</span>
+          <h2>Titanium.<br>Sculpted by space.</h2>
+          <p class="description">Grade 5 titanium alloy frame matches high thermal resilience with ultra-light levitational ease.</p>
+          <div class="spec-highlights">
+            <div class="spec-badge">
+              <span class="badge-num">Grade 5</span>
+              <span class="badge-lbl">Space Titanium</span>
+            </div>
+            <div class="spec-badge">
+              <span class="badge-num">0.2 mm</span>
+              <span class="badge-lbl">Ceramic Bezel</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- SECTION 3: EXPLODED VIEW (Holographic Nodes) -->
+        <section class="story-beat beat-exploded" id="sec-3">
+          <span class="category-tag">Internal Engineering</span>
+          <h2 class="center-title">Zero-G Disassembly</h2>
+          <p class="center-desc">Move cursor near the components to capture structural readouts.</p>
+          
+          <!-- Floating labels in space pointing to components -->
+          <div class="hologram-nodes">
+            <div class="holo-node" style="top: 25%; left: 35%;" data-component="Display Module">
+              <span class="holo-dot"></span>
+              <span class="holo-line"></span>
+              <span class="holo-tag">Super Retina XDR</span>
+            </div>
+            <div class="holo-node" style="top: 42%; left: 62%;" data-component="Triple Lens Array">
+              <span class="holo-dot"></span>
+              <span class="holo-line"></span>
+              <span class="holo-tag">48MP Spatial Camera</span>
+            </div>
+            <div class="holo-node" style="top: 55%; left: 30%;" data-component="A18 Pro Engine">
+              <span class="holo-dot"></span>
+              <span class="holo-line"></span>
+              <span class="holo-tag">A18 Pro 3nm Chip</span>
+            </div>
+            <div class="holo-node" style="top: 70%; left: 52%;" data-component="Battery Cell">
+              <span class="holo-dot"></span>
+              <span class="holo-line"></span>
+              <span class="holo-tag">Graphene Battery</span>
+            </div>
+          </div>
+          
+          <div id="diagnostics-panel" class="glass-card">
+            <h4>COMPONENT TELEMETRY</h4>
+            <p id="diag-name">Select a node...</p>
+            <p id="diag-data" class="micro-copy">Diagnostics stable. Thermal output normal.</p>
+          </div>
+        </section>
+
+        <!-- SECTION 4: CAMERA PLAYGROUND -->
+        <section class="story-beat beat-right" id="sec-4">
+          <span class="category-tag">Optics Lab</span>
+          <h2>Camera Playground</h2>
+          <p class="description">Test daylight clarity and low-light exposure in real-time.</p>
+          
+          <!-- Interactive slider for day/night view -->
+          <div class="camera-interactive glass-card">
+            <div class="slider-container">
+              <img src="https://images.unsplash.com/photo-1509198397868-475647b2a1e5?q=80&w=600&auto=format&fit=crop" class="slider-image day-img" alt="Day View">
+              <div class="slider-night-wrap">
+                <img src="https://images.unsplash.com/photo-1514924013587-c5ab133fdb4c?q=80&w=600&auto=format&fit=crop" class="slider-image night-img" alt="Night View">
+              </div>
+              <div class="slider-handle"></div>
+            </div>
+            <div class="slider-controls">
+              <button class="zoom-btn active" data-zoom="1x">1x Wide</button>
+              <button class="zoom-btn" data-zoom="2x">2x Tele</button>
+              <button class="zoom-btn" data-zoom="10x">10x Space Zoom</button>
+            </div>
+          </div>
+        </section>
+
+        <!-- SECTION 5: APPLE INTELLIGENCE (AI Rewrite) -->
+        <section class="story-beat beat-left" id="sec-5">
+          <span class="category-tag">Apple Intelligence</span>
+          <h2>Neural computing.</h2>
+          <p class="description">Type below to watch Apple Intelligence parse, rewrite, and refine context in real time.</p>
+          
+          <div class="ai-playground glass-card">
+            <textarea id="ai-input" placeholder="Type something raw, e.g. 'tell him i will be late'"></textarea>
+            <button id="ai-rewrite-btn" class="btn-primary">Rewrite with Siri</button>
+            <div class="ai-output-container">
+              <span class="ai-label">APPLE INTELLIGENCE TRANSLATION</span>
+              <p id="ai-output" class="ai-typing-effect">Waiting for input...</p>
+            </div>
+            <!-- Glowing wave generator -->
+            <div class="siri-wave-container">
+              <div class="siri-wave wave-1"></div>
+              <div class="siri-wave wave-2"></div>
+              <div class="siri-wave wave-3"></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- SECTION 6: PERFORMANCE (A18 Pro Speedometer) -->
+        <section class="story-beat beat-right" id="sec-6">
+          <span class="category-tag">Silicon Powerhouse</span>
+          <h2>A18 Pro Engine</h2>
+          <p class="description">Custom 3nm architecture powers raytracing and spatial AI processing smoothly.</p>
+          
+          <div class="perf-interactive glass-card">
+            <div class="gauge-wrap">
+              <canvas id="gauge-canvas" width="160" height="160"></canvas>
+              <div class="gauge-center">
+                <span id="gauge-val">0.0</span>
+                <span class="gauge-unit">TFLOPS</span>
+              </div>
+            </div>
+            <div class="benchmark-details">
+              <div class="bench-item">
+                <span>CPU Speed</span>
+                <span class="bench-pct">+25%</span>
+              </div>
+              <div class="bench-item">
+                <span>GPU Performance</span>
+                <span class="bench-pct">+40%</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- SECTION 7: AUDIO EXPERIENCE -->
+        <section class="story-beat beat-left" id="sec-7">
+          <span class="category-tag">Spatial Audio</span>
+          <h2>Audio in 3D Space</h2>
+          <p class="description">Click play to visualize floating soundwaves and spatial audio resonance.</p>
+          
+          <div class="audio-playground glass-card">
+            <button id="play-audio-btn" class="btn-primary">Play Sound Field</button>
+            <div class="audio-waves-container">
+              <div class="audio-bar"></div>
+              <div class="audio-bar"></div>
+              <div class="audio-bar"></div>
+              <div class="audio-bar"></div>
+              <div class="audio-bar"></div>
+              <div class="audio-bar"></div>
+              <div class="audio-bar"></div>
+            </div>
+            <p class="micro-copy">Dynamic head tracking simulation active.</p>
+          </div>
+        </section>
+
+        <!-- SECTION 8: ECOSYSTEM -->
+        <section class="story-beat beat-cta" id="sec-8">
+          <span class="category-tag">System Integration</span>
+          <h2>Ecosystem Continuity</h2>
+          <p class="cta-subtitle">Watch products float into orbital alignment with Handoff and AirDrop active.</p>
+          
+          <div class="ecosystem-orbiters">
+            <div class="eco-satellite" data-name="Apple Watch"> Watch</div>
+            <div class="eco-satellite" data-name="AirPods Pro">AirPods</div>
+            <div class="eco-satellite" data-name="MacBook Pro">MacBook</div>
+            <div class="eco-satellite" data-name="iPad Pro">iPad</div>
+            <div class="eco-satellite" data-name="Apple Vision Pro">Vision Pro</div>
+          </div>
+          
+          <div id="eco-description-box" class="glass-card">
+            <h4>Continuity Link</h4>
+            <p>Hover an orbiting device to discover cross-system sharing.</p>
+          </div>
+        </section>
+
+        <!-- SECTION 9: COLOR CONFIGURATOR -->
+        <section class="story-beat beat-left" id="sec-9">
+          <span class="category-tag">Chromium Polish</span>
+          <h2>Material Finish</h2>
+          <p class="description">Select a signature titanium shade and watch the surface oxidize in real-time.</p>
+          
+          <div class="color-picker-card glass-card">
+            <div class="color-options">
+              <button class="color-swatch swatch-black active" data-color="black" title="Titanium Black"></button>
+              <button class="color-swatch swatch-natural" data-color="natural" title="Natural Titanium"></button>
+              <button class="color-swatch swatch-white" data-color="white" title="White Titanium"></button>
+              <button class="color-swatch swatch-desert" data-color="desert" title="Desert Titanium"></button>
+            </div>
+            <h4 id="color-label">Titanium Black</h4>
+            <p class="micro-copy">Anodized matte finish with micro-blasted textures.</p>
+          </div>
+        </section>
+
+        <!-- SECTION 10: COMPARE MODELS -->
+        <section class="story-beat beat-right" id="sec-10">
+          <span class="category-tag">Evaluation</span>
+          <h2>Compare Models</h2>
+          
+          <div class="comparison-card glass-card">
+            <table class="compare-table">
+              <thead>
+                <tr>
+                  <th>Feature</th>
+                  <th>15 Pro Max</th>
+                  <th>16 Pro Max</th>
+                  <th class="highlight-cell">17 Pro Max</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Material</td>
+                  <td>Titanium G2</td>
+                  <td>Titanium G5</td>
+                  <td class="highlight-cell">Space Titanium G5+</td>
+                </tr>
+                <tr>
+                  <td>Silicon</td>
+                  <td>A17 Pro</td>
+                  <td>A18 Pro</td>
+                  <td class="highlight-cell">A18 Pro V2 (3nm)</td>
+                </tr>
+                <tr>
+                  <td>Telephoto</td>
+                  <td>5x Optical</td>
+                  <td>5x Optical</td>
+                  <td class="highlight-cell">10x Levitation Zoom</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- SECTION 11: BATTERY EXPERIENCE -->
+        <section class="story-beat beat-left" id="sec-11">
+          <span class="category-tag">Power Management</span>
+          <h2>Energy fields.</h2>
+          <p class="description">High-density battery cells float within electromagnetic rings, charging up to 80% in 15 minutes.</p>
+          
+          <div class="battery-interactive glass-card">
+            <div class="battery-cell-container">
+              <div class="battery-fill"></div>
+              <div class="battery-percent">0%</div>
+            </div>
+            <div class="battery-info">
+              <span>Charging Output: 45W MagSafe</span>
+              <span id="charge-status">GRAVITATIONAL INDUCTION</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- SECTION 12: CUSTOMER REVIEWS -->
+        <section class="story-beat beat-cta" id="sec-12">
+          <span class="category-tag">Verdicts</span>
+          <h2>Spatial Reviews</h2>
+          
+          <div class="reviews-slider">
+            <div class="review-card glass-card">
+              <div class="rating">★★★★★</div>
+              <p>"The anti-gravity alignment makes holding this phone feel completely weightless."</p>
+              <span class="reviewer">— The Verge</span>
+            </div>
+            <div class="review-card glass-card">
+              <div class="rating">★★★★★</div>
+              <p>"10x optical zoom disassembles lens structures on the fly. Unmatched engineering."</p>
+              <span class="reviewer">— MKBHD</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- SECTION 13: TRADE-IN CALCULATOR -->
+        <section class="story-beat beat-left" id="sec-13">
+          <span class="category-tag">Value Exchange</span>
+          <h2>Trade-in Calculator</h2>
+          <p class="description">Calculate instant space-credits by trading in your legacy hardware.</p>
+          
+          <div class="tradein-interactive glass-card">
+            <label for="trade-model">YOUR CURRENT DEVICE</label>
+            <select id="trade-model">
+              <option value="0">Select your device</option>
+              <option value="650">iPhone 16 Pro Max ($650)</option>
+              <option value="500">iPhone 15 Pro Max ($500)</option>
+              <option value="380">iPhone 14 Pro Max ($380)</option>
+              <option value="250">iPhone 13 Pro Max ($250)</option>
+            </select>
+            <div class="tradein-result">
+              <span>Estimated Trade-in Credit</span>
+              <span id="trade-credit-val">$0</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- SECTION 14: PRICING CONFIGURATOR -->
+        <section class="story-beat beat-right" id="sec-14">
+          <span class="category-tag">Options</span>
+          <h2>Pricing Configurator</h2>
+          
+          <div class="pricing-card glass-card">
+            <div class="price-options">
+              <div class="option-block active" data-price="1199">
+                <span>256 GB</span>
+                <span>$1,199 or $49.95/mo</span>
+              </div>
+              <div class="option-block" data-price="1399">
+                <span>512 GB</span>
+                <span>$1,399 or $58.29/mo</span>
+              </div>
+              <div class="option-block" data-price="1599">
+                <span>1 TB</span>
+                <span>$1,599 or $66.62/mo</span>
+              </div>
+            </div>
+            <div class="price-result">
+              <span>Total Price:</span>
+              <span id="price-total">$1,199</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- SECTION 15: AR EXPERIENCE -->
+        <section class="story-beat beat-left" id="sec-15">
+          <span class="category-tag">Augmented Space</span>
+          <h2>Spatial AR Placement</h2>
+          <p class="description">Scan the QR code to project the anti-gravity phone directly inside your current room.</p>
+          
+          <div class="ar-playground glass-card">
+            <div class="qr-container">
+              <!-- Inline QR Code representation using pure SVG for ultimate resolution -->
+              <svg viewBox="0 0 100 100" class="qr-svg">
+                <rect width="100" height="100" fill="#ffffff"/>
+                <path d="M10 10h20v20h-20zM15 15h10v10h-10zM70 10h20v20h-20zM75 15h10v10h-10zM10 70h20v20h-20zM15 75h10v10h-10z" fill="#000000"/>
+                <path d="M40 10h10v10h-10zM55 10h10v10h-10zM40 25h10v10h-10zM55 35h10v10h-10zM25 40h10v10h-10zM10 50h10v10h-10z" fill="#000000"/>
+                <path d="M70 45h20v10h-20zM70 70h10v10h-10zM85 85h10v10h-10zM45 75h15v15h-15z" fill="#000000"/>
+              </svg>
+            </div>
+            <p class="micro-copy">Supports WebXR and VisionOS placement layers.</p>
+          </div>
+        </section>
+
+        <!-- SECTION 16: SUSTAINABILITY -->
+        <section class="story-beat beat-right" id="sec-16">
+          <span class="category-tag">Circular Economy</span>
+          <h2>100% Recycled</h2>
+          <p class="description">The inner chassis, cobalt batteries, and rare earth gold components are constructed entirely from clean, recycled origins.</p>
+          
+          <div class="eco-metrics glass-card">
+            <div class="eco-stat">
+              <span class="eco-val">100%</span>
+              <span class="eco-lbl">Recycled Cobalt</span>
+            </div>
+            <div class="eco-stat">
+              <span class="eco-val">0g</span>
+              <span class="eco-lbl">Carbon Footprint</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- SECTION 17: BUY NOW EXPERIENCE -->
+        <section class="story-beat beat-checkout" id="sec-17">
+          <span class="category-tag">Acquisition</span>
+          <h2>Build iPhone 17 Pro Max</h2>
+          
+          <div class="checkout-card glass-card">
+            <!-- Step Navigation -->
+            <div class="checkout-steps">
+              <span class="step-indicator active" data-step="1">1. Finish</span>
+              <span class="step-indicator" data-step="2">2. Storage</span>
+              <span class="step-indicator" data-step="3">3. Checkout</span>
+            </div>
+            
+            <!-- Step Content -->
+            <div class="step-content" id="step-content-1">
+              <h4>Choose Color</h4>
+              <div class="btn-group-row">
+                <button class="choice-btn active" data-choice="Black">Titanium Black</button>
+                <button class="choice-btn" data-choice="Natural">Natural Titanium</button>
+              </div>
+            </div>
+            <div class="step-content hidden" id="step-content-2">
+              <h4>Choose Storage Capacity</h4>
+              <div class="btn-group-row">
+                <button class="choice-btn active" data-choice="256">256 GB</button>
+                <button class="choice-btn" data-choice="512">512 GB</button>
+              </div>
+            </div>
+            <div class="step-content hidden" id="step-content-3">
+              <h4>Order Summary</h4>
+              <p id="checkout-summary-text">iPhone 17 Pro Max • Titanium Black • 256GB</p>
+              <button id="final-checkout-btn" class="btn-primary">Finalize Order</button>
+            </div>
+            
+            <!-- Step controls -->
+            <div class="checkout-footer">
+              <button id="checkout-prev-btn" class="btn-secondary hidden">Back</button>
+              <button id="checkout-next-btn" class="btn-primary">Continue</button>
+            </div>
+          </div>
+        </section>
+
+        <!-- SECTION 18: CINEMATIC FINALE -->
+        <section class="story-beat beat-hero" id="sec-18">
+          <span class="category-tag">Beyond Gravity</span>
+          <h2 class="climax-tagline">BEYOND GRAVITY.</h2>
+          <p class="subtitle">The Future Doesn't Fall.</p>
+          <div class="cta-row pointer-active">
+            <a href="#buy" class="btn-primary" onclick="window.scrollTo({top: 0, behavior: 'smooth'}); return false;">Experience iPhone Again</a>
+          </div>
+          <p class="micro-copy" style="margin-top: 3rem;">Apple Inc. &copy; 2026. All rights reserved.</p>
+        </section>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer section at the end of scroll to close the page -->
+  <footer class="footer-section">
+    <div class="footer-container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <span class="logo">Apple</span>
+          <p>For Minds That Focus.</p>
+        </div>
+        <div class="footer-links">
+          <div class="link-col">
+            <h4>Product</h4>
+            <a href="#overview">Overview</a>
+            <a href="#design">Design</a>
+            <a href="#engineering">Engineering</a>
+            <a href="#specs">Specifications</a>
+          </div>
+          <div class="link-col">
+            <h4>Support</h4>
+            <a href="#">User Manuals</a>
+            <a href="#">Service & Warranty</a>
+            <a href="#">Contact Us</a>
+          </div>
+          <div class="link-col">
+            <h4>Apple Store</h4>
+            <a href="#">Find a Store</a>
+            <a href="#">Store Locator</a>
+            <a href="#">Apple Card</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Apple Inc. All rights reserved. iPhone 17 Pro Max is a registered trademark of Apple Inc.</p>
+        <div class="footer-legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Cookie Settings</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
